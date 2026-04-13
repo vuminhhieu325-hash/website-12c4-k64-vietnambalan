@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>12C4</title>
+    <link rel="icon" type="image/png" href="./img/Logo.png" />
+    <link rel="stylesheet" href="./css/TV.css" />
+    <link rel="stylesheet" href="./css/Menu.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      a {
+        font-family: "Pacifico", cursive;
+      }
+      body {
+        font-family:
+          "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+        background: #f9fafb;
+        background: linear-gradient(to bottom, #e0f2fe, #fbcfe8);
+      }
+      @media (max-width: 768px) {
+        .banner {
+          height: 250px;
+        }
+
+        .banner h1 {
+          font-size: 28px;
+        }
+      }
+      .banner {
+        background:
+          linear-gradient(rgba(58, 55, 55, 0.5), rgba(0, 0, 0, 0.5)),
+          url("img/LCT.jpeg");
+        background-size: cover;
+        background-position: center;
+        height: 450px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: rgb(255, 255, 255);
+        text-align: center;
+      }
+
+      .banner h1 {
+        font-size: 48px;
+        margin-bottom: 20px;
+      }
+
+      @media (max-width: 768px) {
+        .image-row {
+          flex-direction: column;
+        }
+
+        .item {
+          width: 100%;
+        }
+      }
+
+      .TV {
+        text-align: center;
+        margin-top: 30px;
+        font-size: 60px;
+        color: #ffffff;
+        text-decoration: underline;
+        text-decoration-color: #ffffff;
+        text-decoration-thickness: 1px;
+      }
+
+      .image-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 20px;
+      }
+
+      .item {
+        width: 23%; /* 4 ảnh => ~25% */
+        text-align: center;
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeIn 0.6s forwards;
+      }
+      @keyframes fadeIn {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .item img {
+        width: 100%;
+        height: 300px; /* ảnh dọc */
+        object-fit: cover;
+        border-radius: 10px;
+
+        border: #bfced8 solid 1px;
+      }
+
+      .item p {
+        margin-top: 10px;
+        font-size: 16px;
+        color: #1e293b;
+        background: linear-gradient(to right, #bcd6f7, #f5b7c7);
+      }
+
+      .footer {
+        background: linear-gradient(to right, #bcd6f7, #f5b7c7);
+        text-align: center;
+        padding: 40px 20px;
+        margin-top: 60px;
+      }
+
+      .footer h2 {
+        font-size: 26px;
+        color: #2f3b4c;
+        margin-bottom: 10px;
+      }
+
+      .footer p {
+        color: #444;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="wp">
+      <div id="header">
+        <nav>
+          <a href=" " id="logo">
+            <img src="./img/Logo.png" alt="C4" />
+          </a>
+          <ul id="menu">
+            <li><a href="./index.html">Trang chủ</a></li>
+            <li><a href="./Thanhvien.html">Lớp chúng ta</a></li>
+            <li><a href="./Lop12.html">Album</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="banner">
+      <div class="container">
+        <h1>Lớp chúng ta</h1>
+      </div>
+    </div>
+    <div class="image-row">
+      <div class="item"></div>
+      <div class="item">
+        <img src="img/12C4/CÔ LIÊN.jpeg" />
+        <p>Cô Mai Liên</p>
+      </div>
+      <div class="item"></div>
+    </div>
+
+    <div class="image-row">
+      <div class="item">
+        <img src="img/12C4/TUẤN MINH.jpeg" />
+
+        <p>Nguyễn Đặng Tuấn Minh</p>
+      </div>
+
+      <div class="item">
+        <img src="img/12C4/PHÚC LONG.jpeg" />
+        <p>Nguyễn Phúc Long</p>
+      </div>
+
+      <div class="item">
+        <img src="img/12C4/PHONG.jpeg" />
+        <p>Nguyễn Nguyên Phong</p>
+      </div>
+
+      <div class="item">
+        <img src="img/12C4/ĐẠT.jpeg" class="main-img" onclick="openGallery()" />
+        <p>Chu Xuân Đạt</p>
+      </div>
+    </div>
+    <div class="image-row">
+      <div class="item">
+        <img
+          src="img/12C4/NHUNG.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Lưu Thị Tuyết Nhung</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/BẢO CHÂU.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Trương Bảo Châu</p>
+      </div>
+
+      <div class="item">
+        <img src="img/12C4/VY.jpeg" class="main-img" onclick="openGallery()" />
+        <p>Cao Trần Bảo Vy</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/CHI MAI.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Trương Phạm Chi Mai</p>
+      </div>
+    </div>
+    <div class="image-row">
+      <div class="item">
+        <img
+          src="img/12C4/HOÀNG LONG.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Trần Đắc Hoàng Long</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/HÙNG.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Nguyễn Khánh Hùng</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/ĐỨC HIẾU.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Trần Đức Hiếu</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/MINH TRẦN.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Trần Nhật Minh</p>
+      </div>
+    </div>
+    <div class="image-row">
+      <div class="item">
+        <img
+          src="img/12C4/MINH HIẾU.jpg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Vũ Minh Hiếu</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/NAM KHÁNH.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Nguyễn Lê Nam Khánh</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/ĐỨC LONG.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Nguyễn Đức Long</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/VŨ À VŨ.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Lê Minh Vũ</p>
+      </div>
+    </div>
+    <div class="image-row">
+      <div class="item">
+        <img
+          src="img/12C4/NGỌC ANH.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Nguyễn Ngọc Anh</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/VY ANH.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Phạm Vy Anh</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/MAI PHƯƠNG.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Nguyễn Mai Phương</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/MINH CHÂU.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Bùi Thị Minh Châu</p>
+      </div>
+    </div>
+    <div class="image-row">
+      <div class="item">
+        <img
+          src="img/12C4/THÙY TRANG.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Hoàng Thùy Trang</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/THỦY LINH.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Phùng Thủy Linh</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/QUỲNH ANH.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Trịnh Quỳnh Anh</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/TRÚC.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Nguyễn Thanh Trúc</p>
+      </div>
+    </div>
+    <div class="image-row">
+      <div class="item">
+        <img
+          src="img/12C4/VĂN DŨNG.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Trương Văn Dũng</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/TRÍ DŨNG.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Nguyễn Trí Dũng</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/VŨ KHÁNH.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Phùng Vũ Khánh</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/KIỆT.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Phạm Quang Kiệt</p>
+      </div>
+    </div>
+    <div class="image-row">
+      <div class="item">
+        <img
+          src="img/12C4/VIỆT.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Đặng Tuấn Việt</p>
+      </div>
+
+      <div class="item">
+        <img src="img/12C4/QUÝ.jpeg" class="main-img" onclick="openGallery()" />
+        <p>Nguyễn Hà Thanh Quý</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/ĐĂNG.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Phạm Quang Đăng</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/MINH ANH.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Hoàng Trọng Minh Anh</p>
+      </div>
+    </div>
+    <div class="image-row">
+      <div class="item">
+        <img src="img/12C4/HẢI.jpeg" class="main-img" onclick="openGallery()" />
+        <p>Nguyễn Đức Trí Hải</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/LƯƠNG.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Trần Đức Lương</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/SƠN TÙNG.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Vũ Sơn Tùng</p>
+      </div>
+
+      <div class="item">
+        <img src="img/12C4/ĐỨC.jpeg" class="main-img" onclick="openGallery()" />
+        <p>Phạm Minh Đức</p>
+      </div>
+    </div>
+    <div class="image-row">
+      <div class="item">
+        <img
+          src="img/12C4/QUANG MINH.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Nguyễn Quang Minh</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/NGÔ MINH.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Ngô Nhật Minh</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/QUANG.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Nguyễn Đăng Quang</p>
+      </div>
+    </div>
+    <div class="image-row">
+      <div class="item">
+        <img
+          src="img/12C4/HUYỀN MY.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Trần Huyền My</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/LAN PHƯƠNG.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Nguyễn Trần Lan Phương</p>
+      </div>
+
+      <div class="item">
+        <img src="img/12C4/THƯ.jpeg" class="main-img" onclick="openGallery()" />
+        <p>Nguyễn Trần Anh Thư</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/UYÊN.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Nguyễn Thị Tố Uyên</p>
+      </div>
+    </div>
+    <div class="image-row">
+      <div class="item">
+        <img src="img/12C4/NGA.jpeg" class="main-img" onclick="openGallery()" />
+        <p>Dương Hằng Nga</p>
+      </div>
+
+      <div class="item">
+        <img
+          src="img/12C4/GIA LINH.jpeg"
+          class="main-img"
+          onclick="openGallery()"
+        />
+        <p>Trần Gia Linh</p>
+      </div>
+      <div class="item">
+        <img src="img/12C4/NHI.jpeg" class="main-img" onclick="openGallery()" />
+        <p>Trần Yến Nhi</p>
+      </div>
+    </div>
+    <footer class="footer" style="font-family: &quot;Pacifico&quot;, cursive">
+      <h2>💗We Were Here Together,Thanks For Everything💗</h2>
+      <p>💗12C4|2023 - 2026💗</p>
+    </footer>
+  </body>
+</html>

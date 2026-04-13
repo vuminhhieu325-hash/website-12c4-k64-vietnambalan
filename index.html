@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>12C4</title>
+    <link rel="icon" type="image/png" href="./img/Logo.png" />
+    <link rel="stylesheet" href="./css/Menu.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      a {
+        font-family: "Pacifico", cursive;
+      }
+      body {
+        font-family: times, serif;
+        background: #f9fafb;
+        background: linear-gradient(to bottom, #e0f2fe, #fbcfe8);
+      }
+      @media (max-width: 768px) {
+  .banner {
+    height: 250px;
+  }
+
+  .banner h1 {
+    font-size: 28px;
+  }
+}
+
+      .banner {
+        background:
+          linear-gradient(rgba(58, 55, 55, 0.5), rgba(0, 0, 0, 0.5)),
+          url("img/Banner.webp");
+        background-size: cover;
+        background-position: center;
+        height: 450px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: rgb(255, 255, 255);
+        text-align: center;
+      }
+
+      .banner h1 {
+        font-size: 48px;
+        margin-bottom: 20px;
+      }
+
+      .banner ul {
+        list-style: none;
+      }
+      .image-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 20px;
+      }
+      
+
+      .item {
+        width: 30%;
+        text-align: center;
+      }
+
+      .item img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 10px;
+        transition: 0.3s;
+        border-color: #ff0040;
+        border: 2px solid;
+      }
+      .item a {
+        text-decoration: none;
+        margin-top: 10px;
+        padding: 10px 20px;
+        list-style: none;
+        color: white;
+      }
+      .item button {
+        margin-top: 10px;
+        padding: 10px 20px;
+        background: linear-gradient(to right, #bcd6f7, #f5b7c7);
+        color: rgb(22, 28, 80);
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.3s;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      }
+      .item img:hover {
+        transform: scale(1.05);
+      }
+
+      .item p {
+        margin-top: 10px;
+        font-size: 16px;
+      }
+      .underline {
+        margin: 15px auto 0;
+        width: 250px;
+        height: 4px;
+        border-radius: 5px;
+        background: linear-gradient(to right, #bcd6f7, #f5b7c7);
+      }
+      /* KHUNG CHA */
+.card {
+    display: flex;
+    width: 800px; /* QUAN TRỌNG: khung phải đủ to */
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    
+}
+
+/* ẢNH */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column; /* 🔥 xếp dọc */
+    width: 90%; /* 🔥 co lại */
+  }
+
+  .card img {
+    width: 100%; /* 🔥 full khung */
+    height: auto;
+  }
+}
+.card img {
+    width: 400px;          /* 👉 TĂNG Ở ĐÂY */
+    height: 300px;         /* 👉 TĂNG Ở ĐÂY */
+    object-fit: cover;     /* 👉 không méo ảnh */
+}
+
+/* NỘI DUNG */
+.content {
+    padding: 20px;
+}
+.footer {
+    background: linear-gradient(to right, #bcd6f7, #f5b7c7);
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+
+
+}
+
+
+
+.footer h2 {
+    font-size: 26px;
+    color: #2f3b4c;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #444;
+    font-size: 14px;
+}
+     
+    </style>
+  </head>
+  <body>
+    <div id="wp">
+      <div id="header">
+        <nav >
+          <a href=" " id="logo">
+            <img src="./img/Logo.png" alt="C4" />
+          </a>
+          <ul id="menu">
+            <li><a href="./index.html">Trang chủ</a></li>
+            <li><a href="./Thanhvien.html">Lớp chúng ta</a></li>
+            <li><a href="./Lop12.html">Album</a></li>
+            
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="banner">
+      <div class="container">
+        <h1 style="font-family: &quot;Pacifico&quot;, cursive">
+          MỘT THỜI ĐỂ NHỚ
+        </h1>
+
+        <ul>
+          <li>
+            Chúng ta đã cùng nhau trải qua những năm tháng học trò đầy ý nghĩa.
+          </li>
+          <li>
+            Những kỷ niệm, những tiếng cười, và những bài học quý giá sẽ mãi in
+            đậm trong trái tim chúng ta.
+          </li>
+          <li>
+            Hãy cùng nhau giữ gìn và phát triển tình bạn này, để dù có đi đâu,
+            chúng ta vẫn luôn là một phần của nhau.
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <h2
+        style="
+          text-align: center;
+          font-family: &quot;Pacifico&quot;, cursive;
+          color: #f89bb2;
+        "
+      >
+        Tổng quan
+      </h2>
+      <div class="underline"></div>
+    </div>
+    <div class="image-row">
+      <div class="item">
+        <img src="img/THPT.webp" />
+        <button>
+          <a style="font-family: &quot;Pacifico&quot;, cursive;color:#2f3b4c"
+            >Trường THPT Việt Nam-Ba Lan</a
+          >
+        </button>
+      </div>
+
+      <div class="item">
+        <img src="img/LCT.jpeg" />
+        <button>
+          <a
+            style="font-family: &quot;Pacifico&quot;, cursive;color:#2f3b4c"
+            href="./Thanhvien.html"
+            >Lớp chúng ta</a
+          >
+        </button>
+      </div>
+
+      <div class="item">
+        <img src="img/Hoat dong.JPG" />
+        <button>
+          <a
+            style="font-family: &quot;Pacifico&quot;, cursive;color:#2f3b4c"
+            href="./Lop12.html"
+            >Album
+            </a>
+        </button>
+      </div>
+    </div>
+    <div>
+      <h2
+        style="
+          text-align: center;
+          font-family: &quot;Pacifico&quot;, cursive;
+          color: #f89bb2;
+        "
+      >
+        Miền ký ức
+      </h2>
+  <div class="underline"></div>
+      <div class="card">
+    <img src="img/lop10.jpg" alt="Image">
+    <div class="content">
+        <h2 style="font-family: &quot;Pacifico&quot;, cursive;">Lớp 10</h2>
+        <p>
+            Một hành trình mới tại trường THPT Việt Nam - Ba Lan, khi những ngày đầu còn nhiều bỡ ngỡ và lạ lẫm. Từ những buổi đầu chưa quen lớp, quen bạn, tập thể C4-K64 dần trở nên gần gũi hơn nhờ sự tận tâm của thầy cô và sự thân thiện, cởi mở của mỗi thành viên. Không chỉ cùng nhau học tập, lớp còn gắn kết qua các hoạt động ngoại khóa, tạo nên một tập thể đoàn kết, năng động và đầy kỷ niệm đáng nhớ.
+
+        </p>
+    </div>
+  </div>
+  
+      <div class="card">
+    <img src="img/lop11.JPG" alt="Image">
+    <div class="content">
+        <h2 style="font-family: &quot;Pacifico&quot;, cursive;">Lớp 11</h2>
+        <p>
+            Khoảng thời gian này đánh dấu một chặng đường đặc biệt khi tập thể phải tạm rời ngôi trường quen thuộc để học tại môi trường mới trong thời gian trường cũ xây dựng. Dù có nhiều thay đổi và đôi chút khó khăn ban đầu, các bạn vẫn luôn giữ được tinh thần đoàn kết và thích nghi nhanh chóng. Đáng nhớ hơn cả là khi tất cả mọi người cùng nhau tham gia hoạt động văn nghệ và đạt giải Nhì. Một dấu mốc không chỉ là thành tích mà còn là minh chứng cho sự cố gắng và gắn bó của cả lớp.
+    </div>
+  </div>
+  
+      <div class="card">
+    <img src="img/lop12.jpeg" alt="Image">
+    <div class="content">
+        <h2 style="font-family: &quot;Pacifico&quot;, cursive;">Lớp 12</h2>
+        <p>
+            Đây là khi tập thể lớp được trở về ngôi trường quen thuộc trong diện mạo mới sạch sẽ, khang trang hơn, đánh dấu một hành trình trưởng thành rõ nét của tập thể. Bên cạnh niềm vui đó là áp lực của năm cuối cấp, khi mỗi thành viên đều nỗ lực hết mình cho những mục tiêu riêng. Mọi người vẫn luôn đồng hành, động viên nhau cùng cố gắng. Hy vọng rằng mỗi thành viên sẽ chạm tới cánh cửa của ngôi trường đại học mơ ước, mang theo hành trang là những năm tháng thanh xuân. 
+        </p>
+    </div>
+  </div>
+  <footer class="footer" style="font-family: &quot;Pacifico&quot;, cursive;">
+    <h2>💗We Were Here Together,Thanks For Everything💗</h2>
+    <p> 💗12C4|2023 - 2026💗 </p>
+</footer>
+  </body>
+</html>

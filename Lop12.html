@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>12C4</title>
+    <link rel="icon" type="image/png" href="./img/Logo.png" />
+    <link rel="stylesheet" href="./css/Menu.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      a {
+        font-family: "Pacifico", cursive;
+      }
+      body {
+        font-family: times, serif;
+        background: #f9fafb;
+        background: linear-gradient(to bottom, #e0f2fe, #fbcfe8);
+      }
+      video {
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      }
+      @media (max-width: 768px) {
+        .banner {
+          height: 250px;
+        }
+
+        .banner h1 {
+          font-size: 28px;
+        }
+      }
+      .banner {
+        background:
+          linear-gradient(rgba(58, 55, 55, 0.5), rgba(0, 0, 0, 0.5)),
+          url("img/Hoat dong.JPG");
+        background-size: cover;
+        background-position: center;
+        height: 450px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: rgb(255, 255, 255);
+        text-align: center;
+      }
+
+      .banner h1 {
+        font-size: 48px;
+        margin-bottom: 20px;
+      }
+
+      .image-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 20px;
+      }
+      body {
+        margin: 0;
+        font-family: Arial;
+        background: linear-gradient(135deg, #e0f2fe, #fbcfe8);
+      }
+
+      .title {
+        text-align: center;
+        margin-top: 30px;
+        color: #f89bb2;
+      }
+
+      /* GALLERY */
+      .gallery {
+        column-count: 4; /* 👉 kiểu Pinterest */
+        column-gap: 15px;
+        padding: 20px;
+      }
+
+      @media (max-width: 900px) {
+        .gallery {
+          column-count: 2;
+        }
+      }
+
+      @media (max-width: 500px) {
+        .gallery {
+          column-count: 1;
+        }
+      }
+
+      /* ITEM */
+      .item {
+        break-inside: avoid;
+        margin-bottom: 15px;
+        cursor: pointer;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeIn 0.6s forwards;
+      }
+      @keyframes fadeIn {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .item img,
+      .item video {
+        width: 100%;
+        border-radius: 15px;
+        display: block;
+        transition: 0.3s;
+      }
+
+      .item:hover {
+        transform: scale(1.03);
+      }
+
+      /* LIGHTBOX */
+      .lightbox {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.9);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+      }
+
+      .lightbox img,
+      .lightbox video {
+        max-width: 90%;
+        max-height: 85%;
+        border-radius: 10px;
+      }
+      .underline {
+        margin: 15px auto 0;
+        width: 250px;
+        height: 4px;
+        border-radius: 5px;
+        background: linear-gradient(to right, #bcd6f7, #f5b7c7);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="wp">
+      <div id="header">
+        <nav>
+          <a href=" " id="logo">
+            <img src="./img/Logo.png" alt="C4" />
+          </a>
+          <ul id="menu">
+            <li><a href="./index.html">Trang chủ</a></li>
+            <li><a href="./Thanhvien.html">Lớp chúng ta</a></li>
+            <li><a href="./Lop12.html">Album</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <div class="banner">
+      <div class="container">
+        <h1 style="font-family: &quot;Pacifico&quot;, cursive">Album</h1>
+      </div>
+    </div>
+    <h1 class="title">💙 Our Memories 💙</h1>
+    <div class="underline"></div>
+
+    <div class="gallery" id="gallery"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
